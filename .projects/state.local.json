@@ -1,12 +1,48 @@
 {
   "version": 1,
   "project": {
-    "merchantId": "acct_1TvfssQ8rjfaqMUu",
+    "initializedAt": "2026-07-21T15:52:51.416Z",
     "merchantDisplayName": "Dassbnb",
+    "merchantId": "acct_1TvfssQ8rjfaqMUu",
     "projectId": "project_61V53vnbvmKLRzQQg16V53qF7QE9bQ7ok1d5HGQ5AHlA",
-    "projectName": "dassbnb",
-    "initializedAt": "2026-07-21T15:52:51.416Z"
+    "projectName": "dassbnb"
   },
-  "providers": {},
-  "resources": {}
+  "providers": {
+    "clerk": {
+      "accountRequestId": "facctrq_61V5pI4h69TFYykhf16V53qF7QE9bQ7ok1d5HGQ5ARCa",
+      "configuration": {},
+      "linkedAt": "2026-07-23T18:27:03.239Z",
+      "providerId": "prvdr_61UGOeSW4e0T9Etwn537w",
+      "providerName": "Clerk",
+      "redirectUrl": null,
+      "requestedAt": "2026-07-23T18:27:03.239Z",
+      "status": "complete"
+    }
+  },
+  "resources": {
+    "clerk-plan": {
+      "configuration": {},
+      "createdAt": "2026-07-23T18:27:04.665Z",
+      "lastRevealedAt": "2026-07-23T18:27:05.073Z",
+      "lastStatus": "complete",
+      "name": "clerk-plan",
+      "providerId": "prvdr_61UGOeSW4e0T9Etwn537w",
+      "providerName": "Clerk",
+      "resourceId": "fres_61V5pI8sMYpt1a4py16V53qF7QE9bQ7ok1d5HGQ5ATpQ",
+      "serviceId": "hobby"
+    },
+    "dassbnb": {
+      "configuration": {
+        "app_name": "dassbnb"
+      },
+      "createdAt": "2026-07-23T18:27:09.025Z",
+      "lastRevealedAt": "2026-07-23T18:27:09.493Z",
+      "lastStatus": "complete",
+      "name": "dassbnb",
+      "providerId": "prvdr_61UGOeSW4e0T9Etwn537w",
+      "providerName": "Clerk",
+      "resourceId": "fres_61V5pIAZzF2PvBLwu16V53qF7QE9bQ7ok1d5HGQ5AULY",
+      "serviceId": "auth"
+    }
+  }
 }

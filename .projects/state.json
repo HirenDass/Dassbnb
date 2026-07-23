@@ -1,5 +1,20 @@
 {
   "version": 1,
-  "providers": {},
-  "resources": {}
+  "providers": {
+    "clerk": {
+      "name": "Clerk"
+    }
+  },
+  "resources": {
+    "clerk-plan": {
+      "name": "clerk-plan",
+      "providerName": "Clerk",
+      "serviceId": "hobby"
+    },
+    "dassbnb": {
+      "name": "dassbnb",
+      "providerName": "Clerk",
+      "serviceId": "auth"
+    }
+  }
 }
